@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **本仓库已合并归档。** 后续维护与更新已统一迁移至总仓库：[ai-research-guides / skills/earnings-report-workpaper](https://github.com/richard63985-stack/ai-research-guides/tree/main/skills/earnings-report-workpaper)
+
 # 财报点评与配套底稿 Skill
 
 将中文财报点评、Word 成稿与逐句对应的 Excel 截图底稿串成一个流程。支持 Windows 和 macOS，也可只写正文、给已有 Word 配底稿，或按明确授权批量制作。
